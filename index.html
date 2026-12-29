@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Generator Worksheet Anak Gratis — Lembar Latihan Printable Usia 2–6 Tahun</title>
+<meta name="description" content="Buat lembar latihan anak printable gratis: mewarnai, berhitung 1–10, tracing angka & huruf, dan pola warna. Pilih usia 2–6 tahun, generate, lalu cetak. Tanpa daftar, tanpa bayar.">
+<meta name="keywords" content="worksheet anak, lembar latihan anak, printable anak, mewarnai anak, berhitung anak, tracing huruf, belajar anak usia dini, PAUD, TK">
+<meta property="og:title" content="Generator Worksheet Anak Gratis">
+<meta property="og:description" content="Generate lembar latihan printable untuk anak usia 2–6 tahun: mewarnai, berhitung, tracing, pola warna. Gratis, langsung cetak.">
+<meta property="og:type" content="website">
+<style>
+  :root{--ink:#1f2430;--accent:#f59e0b;--accent2:#2563eb;--bg:#fff8ec;--card:#ffffff;--muted:#6b7280}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+  header{background:linear-gradient(135deg,#fbbf24,#f59e0b);padding:28px 16px 22px;text-align:center}
+  header h1{margin:0 0 6px;font-size:clamp(24px,5vw,38px)}
+  header p{margin:0 auto;max-width:640px;font-size:15px}
+  main{max-width:880px;margin:0 auto;padding:18px 14px 40px}
+  .panel{background:var(--card);border:2px solid #fde68a;border-radius:16px;padding:18px;margin-bottom:18px;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+  .panel h2{margin:0 0 12px;font-size:17px}
+  .row{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+  .row:last-child{margin-bottom:0}
+  label.lbl{width:100%;font-weight:700;font-size:13px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+  button.opt{border:2px solid #e5e7eb;background:#fff;border-radius:999px;padding:9px 16px;font-size:15px;cursor:pointer}
+  button.opt:hover{border-color:var(--accent)}
+  button.opt.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
+  input[type=text]{flex:1;min-width:180px;border:2px solid #e5e7eb;border-radius:10px;padding:10px 12px;font-size:15px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px}
+  button.big{border:none;border-radius:12px;padding:13px 22px;font-size:16px;font-weight:700;cursor:pointer}
+  #btnGenerate{background:var(--accent2);color:#fff}
+  #btnPrint{background:#16a34a;color:#fff}
+  button.big:active{transform:scale(.98)}
+  .promo{background:#eff6ff;border:2px dashed var(--accent2);border-radius:16px;padding:18px;text-align:center;margin-bottom:18px}
+  .promo h2{margin:0 0 6px;font-size:19px}
+  .promo p{margin:0 0 12px;color:#374151;font-size:14px}
+  .promo a.btn{display:inline-block;background:var(--accent2);color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:12px 24px}
+  .promo a.btn.disabled{background:#9ca3af;pointer-events:none}
+  .promo .note{display:block;margin-top:8px;font-size:12px;color:var(--muted)}
+  footer{text-align:center;color:var(--muted);font-size:13px;padding:10px 16px 34px}
+  footer a{color:var(--accent2)}
+  /* ===== Lembar worksheet (A4) ===== */
+  #sheetWrap{display:flex;justify-content:center}
+  #sheet{background:#fff;width:210mm;max-width:100%;min-height:260mm;padding:14mm 13mm;border:1px solid #e5e7eb;border-radius:6px;box-shadow:0 4px 18px rgba(0,0,0,.08)}
+  #sheet .sheet-head{text-align:center;border-bottom:3px dashed var(--accent);padding-bottom:10px;margin-bottom:14px}
+  #sheet .sheet-head h2{margin:0;font-size:26px}
+  #sheet .sheet-head p{margin:4px 0 0;color:var(--muted);font-size:13px}
+  #sheet .name-line{display:flex;gap:24px;font-size:14px;margin-bottom:14px}
+  #sheet .name-line span{border-bottom:2px dotted #9ca3af;flex:1;padding-bottom:2px}
+  #sheet .instruction{font-size:16px;font-weight:600;margin:0 0 14px}
+  .grid{display:grid;gap:14px}
+  .grid.c2{grid-template-columns:1fr 1fr}
+  .grid.c3{grid-template-columns:1fr 1fr 1fr}
+  .cell{border:2px solid #e5e7eb;border-radius:14px;padding:12px;text-align:center}
+  .cell .q{font-size:15px;font-weight:600;margin-bottom:8px}
+  .cell svg{max-width:100%;height:auto}
+  .choices{display:flex;justify-content:center;gap:10px;margin-top:10px}
+  .choices span{width:42px;height:42px;border:2px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:700}
+  .trace-row{display:flex;justify-content:space-around;align-items:center;padding:8px 0;border-bottom:1px dashed #e5e7eb}
+  .trace-row:last-child{border-bottom:none}
+  .trace-char{font-size:64px;font-weight:800;color:transparent;-webkit-text-stroke:2px #9ca3af;line-height:1.1}
+  .trace-char.solid{color:var(--ink);-webkit-text-stroke:0}
+  .pattern-row{display:flex;align-items:center;gap:10px;justify-content:center;padding:10px 0}
+  .shape{width:44px;height:44px;flex:none}
+  .shape.circle{border-radius:50%}
+  .shape.square{border-radius:8px}
+  .shape.blank{border:3px dashed #9ca3af;background:#fff!important;border-radius:10px}
+  .sheet-foot{margin-top:18px;text-align:center;color:var(--muted);font-size:12px}
+  @media print{
+    header,.panel,.promo,footer{display:none!important}
+    body{background:#fff}
+    main{padding:0;max-width:none}
+    #sheet{border:none;box-shadow:none;width:auto;min-height:auto;padding:6mm}
+    @page{size:A4;margin:8mm}
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>🧒 Generator Worksheet Anak</h1>
+  <p>Buat lembar latihan printable gratis untuk anak usia 2–6 tahun. Pilih usia dan aktivitas, klik generate, lalu cetak. Setiap generate hasilnya berbeda!</p>
+</header>
+
+<main>
+  <section class="panel" aria-label="Pengaturan worksheet">
+    <h2>1️⃣ Pilih usia anak</h2>
+    <div class="row" id="ageRow">
+      <button class="opt" data-age="2-3">2–3 tahun</button>
+      <button class="opt active" data-age="4-5">4–5 tahun</button>
+      <button class="opt" data-age="5-6">5–6 tahun</button>
+    </div>
+    <h2>2️⃣ Pilih aktivitas</h2>
+    <div class="row" id="actRow">
+      <button class="opt active" data-act="mewarnai">🎨 Mewarnai</button>
+      <button class="opt" data-act="berhitung">🔢 Berhitung</button>
+      <button class="opt" data-act="tracing">✏️ Tracing Angka &amp; Huruf</button>
+      <button class="opt" data-act="pola">🧩 Pola Warna</button>
+    </div>
+    <h2>3️⃣ Nama anak (opsional)</h2>
+    <div class="row">
+      <input type="text" id="childName" maxlength="30" placeholder="Contoh: Aira">
+    </div>
+    <div class="actions">
+      <button class="big" id="btnGenerate">🔄 Generate Worksheet Baru</button>
+      <button class="big" id="btnPrint">🖨️ Cetak / Simpan PDF</button>
+    </div>
+  </section>
+
+  <section class="promo" aria-label="Paket lengkap">
+    <h2>📦 Mau yang lebih lengkap?</h2>
+    <p><strong>Paket Worksheet Anak Pintar</strong> — 41 halaman siap cetak: 12 mewarnai hewan, warna, berhitung 1–10, tracing, tebak bayangan, labirin, cari perbedaan, hubungkan titik, bentuk, pola, kendaraan, perasaan, dan sertifikat Anak Pintar.</p>
+    <a class="btn disabled" id="productBtn" href="#" rel="noopener">Lihat Paket Lengkapnya</a>
+    <span class="note" id="productNote">Link pembelian segera hadir.</span>
+  </section>
+
+  <div id="sheetWrap">
+    <div id="sheet" aria-live="polite"></div>
+  </div>
+</main>
+
+<footer>
+  Dibuat oleh <a href="https://www.instagram.com/menit.fakta" target="_blank" rel="noopener">@menit.fakta</a> ·
+  Video belajar anak di <a href="https://www.youtube.com/@nursania-k4f" target="_blank" rel="noopener">YouTube @nursania-k4f</a><br>
+  Gratis untuk dipakai di rumah dan di kelas. Selamat belajar sambil bermain! 🌈
+</footer>
+
+<script>
+/* ============================================================
+   KONFIGURASI — ganti link di bawah ini saat penjualan aktif.
+   Contoh: const PRODUCT_URL = "https://lynk.id/menitfakta/xxxx";
+   ============================================================ */
+const PRODUCT_URL = ""; // <-- tempel link Lynk.id Paket Worksheet Anak Pintar di sini
+
+(function(){
+  "use strict";
+  const $ = s => document.querySelector(s);
+  const rand = (a,b)=>Math.floor(Math.random()*(b-a+1))+a;
+  const pick = arr => arr[Math.floor(Math.random()*arr.length)];
+  const shuffle = arr => arr.map(v=>[Math.random(),v]).sort((a,b)=>a[0]-b[0]).map(v=>v[1]);
+
+  let age = "4-5", act = "mewarnai";
+
+  // Tombol produk
+  const btn = $("#productBtn"), note = $("#productNote");
+  if (PRODUCT_URL) {
+    btn.href = PRODUCT_URL; btn.classList.remove("disabled");
+    btn.target = "_blank"; note.textContent = "Klik untuk melihat detail dan membeli paket lengkapnya.";
+  }
+
+  function bindRow(id, key){
+    document.querySelectorAll("#"+id+" .opt").forEach(b=>{
+      b.addEventListener("click",()=>{
+        document.querySelectorAll("#"+id+" .opt").forEach(x=>x.classList.remove("active"));
+        b.classList.add("active");
+        if(key==="age") age=b.dataset.age; else act=b.dataset.act;
+        generate();
+      });
+    });
+  }
+  bindRow("ageRow","age"); bindRow("actRow","act");
+  $("#btnGenerate").addEventListener("click",generate);
+  $("#btnPrint").addEventListener("click",()=>window.print());
+  $("#childName").addEventListener("input",generate);
+
+  /* ---------- Gambar garis mewarnai (SVG orisinal) ---------- */
+  const ART = {
+    kucing:{name:"Kucing",svg:'<circle cx="100" cy="105" r="62"/><polygon points="52,62 40,18 84,40"/><polygon points="148,62 160,18 116,40"/><circle cx="78" cy="98" r="6" fill="#1f2430"/><circle cx="122" cy="98" r="6" fill="#1f2430"/><path d="M92,122 Q100,130 108,122"/><path d="M30,112 L62,116 M32,130 L62,124 M170,112 L138,116 M168,130 L138,124"/>'},
+    ikan:{name:"Ikan",svg:'<path d="M25,100 Q85,35 150,100 Q85,165 25,100 Z"/><polygon points="148,100 185,68 185,132"/><circle cx="58" cy="92" r="6" fill="#1f2430"/><path d="M95,72 Q110,100 95,128 M118,80 Q130,100 118,120"/>'},
+    kupu:{name:"Kupu-kupu",svg:'<ellipse cx="62" cy="72" rx="44" ry="34"/><ellipse cx="138" cy="72" rx="44" ry="34"/><ellipse cx="66" cy="132" rx="36" ry="28"/><ellipse cx="134" cy="132" rx="36" ry="28"/><ellipse cx="100" cy="102" rx="11" ry="48"/><path d="M94,56 Q78,30 62,28 M106,56 Q122,30 138,28"/><circle cx="62" cy="72" r="11"/><circle cx="138" cy="72" r="11"/>'},
+    apel:{name:"Apel",svg:'<path d="M100,58 C78,34 38,44 34,88 C30,134 66,172 100,164 C134,172 170,134 166,88 C162,44 122,34 100,58 Z"/><path d="M100,58 Q102,34 118,24"/><path d="M118,24 Q146,12 156,34 Q132,48 118,24 Z"/>'},
+    mobil:{name:"Mobil",svg:'<path d="M28,128 L34,92 Q36,82 48,80 L70,78 L92,52 Q97,46 106,46 L132,46 Q140,46 146,54 L162,78 L172,82 Q180,85 180,96 L180,128"/><path d="M24,128 L184,128"/><circle cx="62" cy="132" r="17"/><circle cx="148" cy="132" r="17"/><circle cx="62" cy="132" r="6"/><circle cx="148" cy="132" r="6"/><path d="M96,78 L108,56 L130,56 L144,78 Z"/>'},
+    bunga:{name:"Bunga",svg:'<circle cx="100" cy="46" r="24"/><circle cx="142" cy="72" r="24"/><circle cx="126" cy="118" r="24"/><circle cx="74" cy="118" r="24"/><circle cx="58" cy="72" r="24"/><circle cx="100" cy="84" r="20"/><path d="M100,124 L100,182"/><path d="M100,156 Q70,146 62,124 Q92,124 100,156 Z"/>'},
+    burung:{name:"Burung",svg:'<ellipse cx="102" cy="112" rx="56" ry="46"/><circle cx="146" cy="66" r="27"/><polygon points="170,62 196,72 170,82"/><circle cx="152" cy="62" r="5" fill="#1f2430"/><path d="M70,104 Q104,84 128,110 Q100,136 70,104 Z"/><path d="M50,96 L22,76 M52,114 L24,108"/><path d="M92,156 L92,178 M116,156 L116,178"/>'},
+    rumah:{name:"Rumah",svg:'<polygon points="100,26 178,92 22,92"/><rect x="42" y="92" width="116" height="84"/><rect x="86" y="128" width="30" height="48"/><circle cx="109" cy="153" r="3" fill="#1f2430"/><rect x="56" y="108" width="22" height="22"/><rect x="126" y="108" width="22" height="22"/><circle cx="100" cy="66" r="11"/>'}
+  };
+  function artSVG(key,size){
+    return '<svg viewBox="0 0 200 200" width="'+size+'" height="'+size+'" fill="none" stroke="#1f2430" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Gambar '+ART[key].name+' untuk diwarnai">'+ART[key].svg+'</svg>';
+  }
+
+  /* ---------- Bentuk kecil untuk berhitung ---------- */
+  const SHAPES = [
+    {name:"bintang",draw:(x,y)=>'<polygon points="'+x+','+(y-16)+' '+(x+5)+','+(y-5)+' '+(x+16)+','+(y-5)+' '+(x+7)+','+(y+3)+' '+(x+10)+','+(y+15)+' '+x+','+(y+7)+' '+(x-10)+','+(y+15)+' '+(x-7)+','+(y+3)+' '+(x-16)+','+(y-5)+' '+(x-5)+','+(y-5)+'" fill="#fbbf24" stroke="#b45309" stroke-width="2"/>'},
+    {name:"hati",draw:(x,y)=>'<path d="M'+x+','+(y+13)+' C'+(x-20)+','+(y-2)+' '+(x-13)+','+(y-17)+' '+x+','+(y-7)+' C'+(x+13)+','+(y-17)+' '+(x+20)+','+(y-2)+' '+x+','+(y+13)+' Z" fill="#f87171" stroke="#b91c1c" stroke-width="2"/>'},
+    {name:"lingkaran",draw:(x,y)=>'<circle cx="'+x+'" cy="'+y+'" r="14" fill="#60a5fa" stroke="#1d4ed8" stroke-width="2"/>'},
+    {name:"segitiga",draw:(x,y)=>'<polygon points="'+x+','+(y-16)+' '+(x+16)+','+(y+13)+' '+(x-16)+','+(y+13)+'" fill="#4ade80" stroke="#15803d" stroke-width="2"/>'}
+  ];
+
+  function head(title,instruction){
+    const name = $("#childName").value.trim();
+    return '<div class="sheet-head"><h2>'+title+'</h2><p>Worksheet Anak Pintar · Usia '+age+' tahun</p></div>'
+      +'<div class="name-line"><span>Nama: '+escapeHtml(name)+'</span><span style="flex:.5">Tanggal:</span></div>'
+      +'<p class="instruction">'+instruction+'</p>';
+  }
+  function foot(){ return '<div class="sheet-foot">⭐ Hebat! Kamu sudah berusaha dengan baik. ⭐<br>@menit.fakta</div>'; }
+  function escapeHtml(s){return s.replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+  /* ---------- Aktivitas ---------- */
+  function genMewarnai(){
+    const count = age==="2-3" ? 2 : 4;
+    const keys = shuffle(Object.keys(ART)).slice(0,count);
+    const size = count===2 ? 250 : 190;
+    let cells = keys.map(k=>'<div class="cell"><div class="q">Warnai '+ART[k].name+' ini ya!</div>'+artSVG(k,size)+'</div>').join("");
+    return head("🎨 Ayo Mewarnai!","Warnai gambar-gambar di bawah ini dengan warna kesukaanmu. Jangan keluar garis ya!")
+      +'<div class="grid '+(count===2?"c2":"c2")+'">'+cells+'</div>'+foot();
+  }
+
+  function genBerhitung(){
+    const max = age==="2-3" ? 5 : age==="4-5" ? 8 : 10;
+    const rows = age==="2-3" ? 4 : 6;
+    let cells="";
+    for(let i=0;i<rows;i++){
+      const n = rand(1,max), shape = pick(SHAPES);
+      let pts="";
+      for(let j=0;j<n;j++){
+        const col=j%5, row=Math.floor(j/5);
+        pts += shape.draw(34+col*42, 34+row*46);
+      }
+      const wrong = shuffle([n+1,n-1,n+2].filter(v=>v>=1&&v<=max+2)).slice(0,2);
+      const choices = shuffle([n,...wrong]).map(v=>'<span>'+v+'</span>').join("");
+      cells += '<div class="cell"><div class="q">Ada berapa '+shape.name+'?</div>'
+        +'<svg viewBox="0 0 210 100" width="210" height="100">'+pts+'</svg>'
+        +'<div class="choices">'+choices+'</div></div>';
+    }
+    return head("🔢 Ayo Berhitung!","Hitung gambarnya, lalu lingkari angka yang benar.")
+      +'<div class="grid c2">'+cells+'</div>'+foot();
+  }
+
+  function genTracing(){
+    const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ".split("");
+    const items = age==="2-3"
+      ? shuffle(["1","2","3","4","5"]).slice(0,3)
+      : shuffle([...letters]).slice(0,3).concat(shuffle(["1","2","3","4","5","6","7","8","9","10"]).slice(0,2));
+    const reps = age==="2-3" ? 3 : 4;
+    let rows = items.map(ch=>{
+      let s='<span class="trace-char solid">'+ch+'</span>';
+      for(let i=0;i<reps;i++) s+='<span class="trace-char">'+ch+'</span>';
+      return '<div class="trace-row">'+s+'</div>';
+    }).join("");
+    return head("✏️ Tracing Angka & Huruf","Ikuti garis putus-putusnya dengan pensilmu. Pelan-pelan saja, kamu pasti bisa!")
+      +rows+foot();
+  }
+
+  function genPola(){
+    const colors=[["#ef4444","merah"],["#3b82f6","biru"],["#22c55e","hijau"],["#f59e0b","kuning"],["#a855f7","ungu"],["#ec4899","pink"]];
+    const rows = age==="2-3" ? 4 : 5;
+    let html="";
+    for(let i=0;i<rows;i++){
+      const [c1,c2] = shuffle(colors).slice(0,2);
+      const kind = pick(["circle","square"]);
+      const len = age==="5-6" ? 7 : 6;
+      let seq="";
+      for(let j=0;j<len;j++){
+        if(j===len-1){ seq+='<div class="shape blank" aria-label="kotak kosong"></div>'; }
+        else{
+          const c = (age==="5-6" ? (j%3===2?c2:c1) : (j%2===0?c1:c2));
+          seq+='<div class="shape '+kind+'" style="background:'+c[0]+'"></div>';
+        }
+      }
+      html+='<div class="cell"><div class="pattern-row">'+seq+'</div></div>';
+    }
+    return head("🧩 Pola Warna","Perhatikan polanya. Warna apa yang berikutnya? Warnai kotak kosongnya!")
+      +'<div class="grid" style="grid-template-columns:1fr">'+html+'</div>'+foot();
+  }
+
+  function generate(){
+    const sheet = $("#sheet");
+    if(act==="mewarnai") sheet.innerHTML = genMewarnai();
+    else if(act==="berhitung") sheet.innerHTML = genBerhitung();
+    else if(act==="tracing") sheet.innerHTML = genTracing();
+    else sheet.innerHTML = genPola();
+  }
+  generate();
+})();
+</script>
+</body>
+</html>
